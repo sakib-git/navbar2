@@ -66,7 +66,7 @@ const Navbar = () => {
         <div className="flex gap-5">
           <button className="hover:text-[#8d5fd8]">Log in</button>
           <button className="text-white bg-[#8d5fd8] px-4 py-2 rounded-full">Book a Demo</button>
-          <button className="hover:text-[#8d5fd8] px-4 py-2 rounded-full border-2 border-[#8d5fd8]">Contact</button>
+          <button className="hover:text-[#8d5fd8] px-4 py-2 rounded-full border-2 border-[#8d5fd8] text-[#8d5fd8]">Contact</button>
         </div>
       </div>
     </div>
